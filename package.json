@@ -46,7 +46,7 @@
     "angular-in-memory-web-api": "~0.21.0",
     "apexcharts": "^5.10.0",
     "base64-js": "^1.5.1",
-    "date-fns": "^4.1.0",
+    "date-fns": "^4.4.0",
     "ngx-permissions": "^19.0.0",
     "ngx-progressbar": "^14.0.0",
     "photoviewer": "^3.11.1",
