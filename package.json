@@ -67,7 +67,7 @@
     "angular-cli-ghpages": "^3.0.0",
     "angular-eslint": "^21.3.1",
     "cpr": "^3.0.1",
-    "eslint": "^10.3.0",
+    "eslint": "^10.9.1",
     "gulp": "^5.0.0",
     "gulp-each": "^0.5.0",
     "husky": "^9.1.6",
